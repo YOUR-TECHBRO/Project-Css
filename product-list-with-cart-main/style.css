@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main .img{
+    width: 200px;
+    height: 200px;
+}
+
+main .img:hover{
+    opacity: 60%;
+    transform: scale(1.05);
+    transition: ease-in 1s;
+}
+
+.book{
+    display: flex;
+    gap: 20px;
+}
+div a{
+    text-decoration: none;
+    color: black;
+}
+h3{
+    margin-left: 150px;
+    font-size: 30px;
+    font-weight: 100px;
+}
+
+@media only screen and (max-width: 850px) {
+    .book {
+        flex-direction: column;
+        align-items: center;
+    }
+    .img {
+        width: 100%;
+    }
+}
